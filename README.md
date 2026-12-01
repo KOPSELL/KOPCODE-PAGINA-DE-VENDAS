@@ -32,12 +32,12 @@ O site é estático, portanto pode ser hospedado também no Netlify ou GitHub Pa
 
 No arquivo `script.js`, no início, existe:
 
-`js
+```js
 const CONTACT = Object.freeze({
   whatsapp: "",
   instagram: ""
 });
-`
+```
 
 Preencha apenas **contatos verificados da KOPCODE**:
 
