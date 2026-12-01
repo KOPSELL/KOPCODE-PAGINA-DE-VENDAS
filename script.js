@@ -126,6 +126,8 @@
     form.hidden = true;
     result.hidden = false;
     if (copyStatus) copyStatus.textContent = "";
+    const copyLabel = copyButton?.querySelector("span:first-child");
+    if (copyLabel) copyLabel.textContent = "Copiar mensagem";
 
     // If a verified WhatsApp number is later added above, enable a direct handoff.
     if (CONTACT.whatsapp && /^[1-9]\d{9,14}$/.test(CONTACT.whatsapp)) {
